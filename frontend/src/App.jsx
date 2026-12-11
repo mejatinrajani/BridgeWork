@@ -2,7 +2,11 @@ import React from "react";
 import Hero from "./components/Hero";
 import EcosystemOrbit from "./components/EcosystemOrbit";
 import ServiceShowcase from "./components/ServiceShowcase";
+import HowWeShip from "./components/HowWeShip";
+import Testimonials from "./components/Testimonials";
+import FaqSection from "./components/FaqSection";
 import ProjectConfigurator from "./components/ProjectConfigurator";
+import Footer from "./components/Footer";
 
 export default function App() {
   return (
@@ -14,8 +18,12 @@ export default function App() {
         <Hero />
         <EcosystemOrbit />
         <ServiceShowcase />
+        <HowWeShip />
+        <Testimonials />
+        <FaqSection />
         <ProjectConfigurator />
       </main>
+      <Footer />
     </div>
   );
 }

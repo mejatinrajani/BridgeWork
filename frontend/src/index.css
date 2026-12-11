@@ -53,3 +53,23 @@
 .animate-orbit-reverse {
   animation: spinReverseSlow 48s linear infinite;
 }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px; 
+}
+
+@keyframes sprintCardEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-sprint-enter {
+  animation: sprintCardEnter 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
